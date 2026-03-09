@@ -2,7 +2,8 @@ hello! this page will show you the basics of photojr
 
 ## adding stuff
 you can add images by pressing "+ image" and choosing whatever image you like<br>
-add text by simply clicking "+ text" and done! you can customize the font, weight, size and color of them
+add text by simply clicking "+ text" and done! you can customize the font, weight, size and color of them<br><br>
+drag n' dropping stuff works too! simply drag n drop the image file you want and it'll be imported into the program
 
 ## sidebar
 the sidebar contains useful tools, including:
