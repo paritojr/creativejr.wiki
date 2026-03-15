@@ -24,7 +24,7 @@ every layer (except brush layers) have an option for modifying blend modes, here
 and more!
 
 ## layers
-if a layer has 3 dots, it has settings you can change and modify<br>
+you can modify settings for a layer on the top bar<br>
 each layer has an "X" button, which deletes the layer instantly<br><br>
 every layer can be rotated and moved around with the touchpad or mouse (except brush layers)<br>
 to rotate, move the layers or scale the canvas, simply pinch and interact with the touchpad<br>
