@@ -10,6 +10,7 @@ the sidebar contains useful tools, including:
 * shapes: make squares or ellipses, when asked for the shape type, choose one of the options that are available
 * brush: draw whatever tf you want, change brush weight and color
 * eyedropper: select a color from the canvas, you can also trigger it by pressing `I`
+* grab tool: use the grab tool to move around the canvas wherever you want, press `G` to trigger it
 * palette: make your own palettes! add colors and click one to select it (it will apply to your brush layer if the layer is selected)
 
 ## blend modes
