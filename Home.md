@@ -1,8 +1,8 @@
 welcome to the creativejr wiki!
 
-here you can learn everything about creativejr and it's tools
+here you can learn everything about creativejr and its apps
 
-for starters, creativejr has 2 tools:
+for starters, creativejr has 2 apps:
 - photojr
 - mebmjr
 
