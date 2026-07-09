@@ -1,4 +1,4 @@
-photojr is a photo editing tool
+photojr is a photo editing app
 
 with it you can:
 - draw stuff over it
