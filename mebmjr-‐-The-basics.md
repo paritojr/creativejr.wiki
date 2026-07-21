@@ -31,6 +31,11 @@ anyways, after doing that, you should be able to see a blue line appear on the l
 if you wanna change the position of the layer in the timeline or change its duration, drag the selected layer or resize it<br/>
 (NOTE: you might have to split the layer if the layer is a video one, press "S" to do it)
 
+another thing you can do is also move layers from their vertical position, like this!:<br/>
+<img width="400" height="200" alt="duh" src="https://github.com/user-attachments/assets/7c1be299-4e4a-4714-b78a-475c43e2aa70" />
+<br/>pretty ez :)
+
+
 ## exporting
 personally, i would choose MP4, but ofc, you can choose whichever suites you the most<br/>
 to modify the export format you just need to go to the triple dots and then change the format<br/>
