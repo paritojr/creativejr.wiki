@@ -21,7 +21,7 @@ text is also simple! you can:
 and you can change them all on the three dots for each text element on the right side panel!
 
 ## editing
-you can select layers, selected layers will be shown as color white in the timeline, then, you can make keyframes on the layer<br/>
+you can select layers (selected layers will be shown as color white in the timeline btw), then, you can make keyframes on the layer<br/>
 to make a keyframe, move, rotate or scale the selected object, you can use the touchpad and mouse!<br/><br/>
 interact with the touchpad to modify the object, on mouse, hold `Ctrl` or `Shift` while scrolling to scale the object and hold `Alt` while scrolling to rotate it<br/>
 anyways, after doing that, you should be able to see a blue line appear on the layer in the timeline, if not, check if:
